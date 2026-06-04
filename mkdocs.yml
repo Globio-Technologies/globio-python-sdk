@@ -1,0 +1,10 @@
+site_name: Globio Python SDK
+site_description: Official documentation for the Globio Python SDK
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+
+plugins:
+  - search
